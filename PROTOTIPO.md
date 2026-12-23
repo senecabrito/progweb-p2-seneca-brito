@@ -31,8 +31,10 @@ Sistema para gestão de uma clínica veterinária que permite cadastrar e consul
 
 ## Link do Figma
 
-Pendente de criação e compartilhamento do protótipo.
+[Apresentar protótipo no Figma](https://www.figma.com/proto/WYkRzBqvTY3C2Dai69yall/Projeto-2---Cl%C3%ADnica-Veterin%C3%A1rialed?node-id=0-1&t=rsGtplIRFl71yDbS-1)
+
+O link está configurado como **Anyone can view** e foi aberto em uma janela InPrivate. O fluxo foi conferido no modo de apresentação, incluindo cadastro, erro e confirmação de remoção. Há telas de lista vazia, carregamento, erro e sucesso.
 
 ## Teste com uma pessoa
 
-Pendente de teste com uma pessoa. Registrar o participante e os dois pontos de hesitação após a sessão.
+Pendente de sessão com uma pessoa. A tarefa sugerida é cadastrar um tutor e removê-lo sem explicação da interface. Registrar o participante e os dois pontos de hesitação observados após a sessão.
