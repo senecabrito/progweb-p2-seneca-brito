@@ -23,11 +23,11 @@ Sistema para gestão de uma clínica veterinária que permite cadastrar e consul
 
 ## Wireframe e componentes
 
-![Wireframe da tela principal](docs/s7/wireframe.jpg)
+A tela principal organiza o cabeçalho no topo, o aviso de operação abaixo dele, o formulário de cadastro à esquerda e a lista de tutores à direita. Em telas menores, formulário e lista ficam empilhados.
 
 - Componentes — Cabecalho, Aviso, FormTutor, ListaTutores e ItemTutor.
 - Estado — a lista de tutores e o aviso ficam no App. Os campos e o erro local ficam no FormTutor.
-- O wireframe foi desenhado digitalmente para registrar a estrutura da tela.
+- O fluxo prevê as mensagens de erro junto ao campo, os avisos de sucesso e a confirmação de remoção com o nome do tutor.
 
 ## Link do Figma
 
